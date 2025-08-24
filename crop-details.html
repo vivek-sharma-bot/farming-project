@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>फसल विवरण - सफल किसान</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f9fdf9;
+      color: #333;
+      padding: 20px;
+    }
+    header {
+      background: #2e7d32;
+      color: white;
+      padding: 12px;
+      text-align: center;
+      font-size: 26px;
+      font-weight: bold;
+    }
+    .content {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      margin-top: 20px;
+    }
+    .back-btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 8px 15px;
+      background: #2e7d32;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>🌱 फसल विवरण</header>
+  <a href="other-crops.html" class="back-btn">⬅ Back</a>
+
+  <div class="content" id="crop-info">
+    लोड हो रहा है...
+  </div>
+
+  <script>
+    // Get crop from URL
+    const params = new URLSearchParams(window.location.search);
+    const crop = params.get("crop");
+
+    // Crop details data
+    const cropDetails = {
+      sugarcane: {
+        name: "गन्ना (Sugarcane)",
+        details: "गन्ना मुख्य रूप से चीनी, गुड़ और इथेनॉल उत्पादन के लिए उगाया जाता है। इसकी फसल को गर्म और आर्द्र जलवायु की आवश्यकता होती है।"
+      },
+      cotton: {
+        name: "कपास (Cotton)",
+        details: "कपास वस्त्र उद्योग के लिए एक प्रमुख फसल है। इसे काली मिट्टी और गर्म जलवायु में उगाया जाता है।"
+      },
+      pulses: {
+        name: "दालें (Pulses)",
+        details: "दालें प्रोटीन का मुख्य स्रोत हैं। इनकी खेती शुष्क और अर्ध-शुष्क क्षेत्रों में की जाती है।"
+      },
+      soybean: {
+        name: "सोयाबीन (Soybean)",
+        details: "सोयाबीन तेल और पशु आहार के लिए महत्वपूर्ण है। इसे मानसून के मौसम में बोया जाता है।"
+      },
+      potato: {
+        name: "आलू (Potato)",
+        details: "आलू एक प्रमुख सब्ज़ी फसल है। यह ठंडी जलवायु में अच्छी उपज देता है।"
+      },
+      onion: {
+        name: "प्याज (Onion)",
+        details: "प्याज भारतीय भोजन का महत्वपूर्ण हिस्सा है। इसकी खेती सभी प्रकार की मिट्टियों में की जा सकती है।"
+      }
+    };
+
+    // Show details
+    if (cropDetails[crop]) {
+      document.getElementById("crop-info").innerHTML = `
+        <h2>${cropDetails[crop].name}</h2>
+        <p>${cropDetails[crop].details}</p>
+      `;
+    } else {
+      document.getElementById("crop-info").innerHTML = "<p>⚠ यह फसल उपलब्ध नहीं है।</p>";
+    }
+  </script>
+
+</body>
+</html>

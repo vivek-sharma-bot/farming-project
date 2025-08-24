@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>सफल किसान - Sign Up</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f2f7f2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .signup-container {
+      background: white;
+      padding : 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      width: 350px;
+      text-align: center;
+    }
+    .signup-container h2 {
+      margin-bottom: 20px;
+      color: #2e7d32;
+    }
+    .input-group {
+      margin-bottom: 15px;
+      margin-right: 20px;
+      text-align: left;
+    }
+    .input-group label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+      color: #333;
+    }
+    .input-group input {
+      width: 100%;
+      padding: 10px;
+      border: 2px solid #2e7d32;
+      border-radius: 8px;
+      outline: none;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #2e7d32;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #256427;
+    }
+    .options {
+      margin-top: 15px;
+      font-size: 14px;
+    }
+    .options a {
+      color: #2e7d32;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .back-link {
+      display: block;
+      text-align: center;
+      margin-top: 15px;
+      text-decoration: none;
+      color: #2e7d32;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="signup-container">
+    <h2>📝 Sign Up</h2>
+    <form onsubmit="return registerUser()">
+      <div class="input-group">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" required>
+      </div>
+      <div class="input-group">
+        <label for="email">Email / Phone</label>
+        <input type="text" id="email" required>
+      </div>
+      <div class="input-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" required>
+      </div>
+      <div class="input-group">
+        <label for="confirm">Confirm Password</label>
+        <input type="password" id="confirm" required>
+      </div>
+      <button type="submit">Create Account</button>
+    </form>
+
+    <div class="options">
+      <p>Already have an account? <a href="login.html">Login</a></p>
+    </div>
+    <a href="index.html" class="back-link">⬅ Back to Home</a>
+  </div>
+  
+
+  <script>
+    function registerUser() {
+      let name = document.getElementById("name").value;
+      let email = document.getElementById("email").value;
+      let pass = document.getElementById("password").value;
+      let confirm = document.getElementById("confirm").value;
+
+      if(pass !== confirm) {
+        alert("Passwords do not match!");
+        return false;
+      }
+
+      alert("Welcome " + name + " 🎉 Your account has been created!");
+      return false; // prevent actual page reload
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>सफल किसान</title> 
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f2f7f2;
+      color: #333;
+    }
+    header {
+      background: #2e7d32;
+      color: white;
+      padding: 10px 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 24px;
+      font-weight: bold;
+    }
+    header2 {
+      background: #e4e6e4;
+      color: rgb(4, 95, 17);
+      padding: 10px 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 24px;
+      font-weight: bold;
+    }
+    .auth-icons {
+      display: flex;
+      gap: 15px;
+    }
+    .auth-icons div {
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: normal;
+    }
+    .auth-icons img {
+      width: 24px;
+      height: 24px;
+      margin-right: 6px;
+    }
+    .search-bar {
+      display: flex;
+      justify-content: center;
+      margin: 20px;
+    }
+    .search-bar input {
+      width: 60%;
+      padding: 10px;
+      border: 2px solid #2e7d32;
+      border-radius: 8px 0 0 8px;
+      outline: none;
+    }
+    .search-bar button {
+      padding: 10px 20px;
+      border: none;
+      background: #2e7d32;
+      color: white;
+      border-radius: 0 8px 8px 0;
+      cursor: pointer;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.3s;
+      cursor: pointer;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    .card img {
+      width: 80px;
+      height: 80px;
+    }
+    footer {
+      background: #2e7d32;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+    .container2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+    .crop-card2 {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+      padding: 15px;
+      cursor: pointer;
+      transition: transform 0.2s ease-in-out;
+    }
+    .crop-card2:hover {
+      transform: scale(1.05);
+    }
+    .crop-card2 img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    /* 🔍 Search Results */
+    #results {
+      margin: 20px auto;
+      width: 80%;
+      background: white;
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      text-align: center;
+      font-size: 18px;
+    }
+  </style>
+</head>
+
+<header>सफल किसान
+  <div class="auth-icons">
+    <div onclick="window.location.href='login.html'">
+      <img src="https://img.icons8.com/fluency/48/user-male-circle.png" alt="Login"> Login
+    </div>
+    <div onclick="window.location.href='signup.html'">
+      <img src="https://img.icons8.com/fluency/48/add-user-male.png" alt="Sign Up"> Sign Up
+    </div>
+  </div>
+</header>
+
+<body>
+  <div class="search-bar">
+    <input type="text" id="search" placeholder="Search for crops...">
+    <button onclick="searchCrop()">Search</button>
+  </div>
+
+  <!-- 🔍 Results will show here -->
+  <div id="results"></div>
+
+  <div class="container">
+    <div class="card" onclick="window.location.href='https://agriwelfare.gov.in/'">
+     <img src="https://img.icons8.com/fluency/96/plant-under-sun.png" alt="Sell Crop">
+      <h3 >Government Schemes</h3>
+    </div>
+    <div class="card" onclick="window.location.href='buy-sell.html'">
+      <img src="https://img.icons8.com/fluency/96/shopping-cart.png" alt="Buy Crop">
+      <h3>Buy/Sell Crop</h3>
+    </div>
+    <div class="card" onclick="window.location.href='crop-info.html'">
+      <img src="https://img.icons8.com/fluency/96/info.png" alt="Crop Info">
+      <h3>Check your Crop Info</h3>
+    </div>
+    <div class="card" onclick="window.location.href='how-to-grow-.html'">
+      <img src="https://img.icons8.com/fluency/96/farm.png" alt="Grow Crop">
+      <h3>How to Grow Crop</h3>
+    </div>
+  </div>
+
+  <header2>🌾 फसल जानकारी</header2>
+  <div class="container2">
+    <div class="crop-card2" onclick="window.location.href='maize.html'">
+      <img src="https://img.icons8.com/color/200/corn.png" alt="मक्का">
+      <h3>मक्का (Maize)</h3>
+    </div>
+    <div class="crop-card2" onclick="window.location.href='wheat.html'">
+      <img src="https://img.icons8.com/color/200/wheat.png" alt="गेहूँ">
+      <h3>गेहूँ (Wheat)</h3>
+    </div>
+    <div class="crop-card2"onclick="window.location.href='rice.html'">
+      <img src="https://img.icons8.com/color/200/rice-bowl.png" alt="धान">
+      <h3>धान (Rice)</h3>
+    </div>
+    <div class="crop-card2"onclick="window.location.href='other-crops.html'">
+      <img src="https://img.icons8.com/color/200/vegetarian-food.png" alt="अन्य फसलें">
+      <h3>अन्य फसलें (Other crops)</h3>
+    </div>
+  </div>
+
+  <footer>© 2025 सफल किसान | Empowering Farmers</footer>
+
+  <script>
+  // Crop search mapping to pages
+  const cropPages = {
+    "maize": "maize.html",
+    "wheat": "wheat.html",
+    "rice": "rice.html",
+    "crops": "other-crops.html",
+    "buy": "buy.html",
+    "sale": "sell.html",
+    "grow crops": "how-to-grow-.html",
+  };
+
+  function searchCrop() {
+    let query = document.getElementById("search").value.toLowerCase().trim();
+    let resultsDiv = document.getElementById("results");
+
+    if (query === "") {
+      resultsDiv.innerHTML = "<b>Please enter a crop name!</b>";
+      return;
+    }
+
+    if (cropPages[query]) {
+      // ✅ Redirect to the crop page
+      window.location.href = cropPages[query];
+    } else {
+      resultsDiv.innerHTML = "<b>❌ Data not available for:</b> " + query;
+    }
+  }
+</script>
+</body>
+</html>

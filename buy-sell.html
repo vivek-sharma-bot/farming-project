@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buy / Sell Crop - सफल किसान</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f9fdf9;
+      color: #333;
+    }
+    header {
+      background: #2e7d32;
+      color: white;
+      padding: 15px;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+    }
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+      margin-top: 50px;
+      flex-wrap: wrap;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      padding: 30px;
+      text-align: center;
+      width: 250px;
+      cursor: pointer;
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: scale(1.08);
+    }
+    .card img {
+      width: 80px;
+      height: 80px;
+      margin-bottom: 15px;
+    }
+    .card h3 {
+      margin: 0;
+      font-size: 20px;
+      color: #2e7d32;
+    }
+    footer {
+      background: #2e7d32;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 50px;
+    }
+      .back-btn {
+      display: inline-block;
+      margin-bottom: 15px;
+      margin-top: 10px;
+      padding: 8px 15px;
+      background: #2e7d32;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <header>🌾 Buy / Sell Crop</header>
+  <a href="index.html" class="back-btn">⬅ Back</a>
+
+  <div class="container">
+    <!-- Buy Card -->
+    <div class="card" onclick="window.location.href='buy.html'">
+      <img src="https://img.icons8.com/fluency/96/shopping-cart.png" alt="Buy Crop">
+      <h3>Buy Crops</h3>
+    </div>
+
+    <!-- Sell Card -->
+    <div class="card" onclick="window.location.href='sell.html'">
+      <img src="https://img.icons8.com/fluency/96/money-bag.png" alt="Sell Crop">
+      <h3>Sell Crops</h3>
+    </div>
+  </div>
+
+  <footer>© 2025 सफल किसान | Empowering Farmers</footer>
+</body>
+</html>
+
+

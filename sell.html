@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sell Crops - सफल किसान</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f9fdf9;
+      color: #333;
+    }
+    header {
+      background: #2e7d32;
+      color: white;
+      padding: 15px;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+    }
+    .container {
+      max-width: 600px;
+      margin: 40px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    h2 {
+      text-align: center;
+      color: #2e7d32;
+      margin-bottom: 20px;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 6px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+    button {
+      margin-top: 20px;
+      background: #2e7d32;
+      color: white;
+      padding: 12px;
+      width: 100%;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background: #256928;
+    }
+    footer {
+      background: #2e7d32;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 40px;
+    }
+      .back-btn {
+      display: inline-block;
+      margin-bottom: 15px;
+      margin-top: 10px;
+      padding: 8px 15px;
+      background: #2e7d32;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <header>🌾 Sell Your Crops</header>
+  <a href="buy-sell.html" class="back-btn">⬅ Back</a>
+
+  <div class="container">
+    <h2>Crop Selling Form</h2>
+    <form>
+      <label for="cropName">Crop Name</label>
+      <input type="text" id="cropName" name="cropName" placeholder="e.g., Wheat, Rice" required>
+
+      <label for="quantity">Quantity (in Quintals)</label>
+      <input type="number" id="quantity" name="quantity" placeholder="Enter quantity" required>
+
+      <label for="price">Expected Price (per Quintal)</label>
+      <input type="number" id="price" name="price" placeholder="Enter price" required>
+
+      <label for="location">Your Location</label>
+      <input type="text" id="location" name="location" placeholder="Village / City" required>
+
+      <label for="contact">Contact Number</label>
+      <input type="tel" id="contact" name="contact" placeholder="Enter phone number" required>
+
+      <label for="details">Additional Details</label>
+      <textarea id="details" name="details" rows="4" placeholder="Write any extra info..."></textarea>
+
+      <button type="submit">Submit Crop for Sale</button>
+    </form>
+  </div>
+
+  <footer>© 2025 सफल किसान | Empowering Farmers</footer>
+</body>
+</html>
